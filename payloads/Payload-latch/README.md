@@ -43,7 +43,7 @@ Origin: DAO bounty 155 ($500 USDC, unclaimed), folded into an in-house meetup bu
 - powerday 995 aluminum pin block with its servo frame. MG995 with a blue 25T aluminum horn. M3 bolt and nyloc nut as the linkage pivot.
 - **No return spring.** The servo drives and holds the pin in both positions. With power removed the pin is retained by gear friction only.
 - One L shaped PA6-CF bracket. Four M3 socket heads into heat set inserts hold the servo frame. The buck sits exposed on the bracket top face. The bracket bolts to the JMRRC male clip plate, which carries the Attach Interface PCB V1.4 payload side (10 pads) on 4× M2.
-- Printed zip tie saddle on the bracket side for lead strain relief.
+- Printed zip tie saddle on the bracket side for wire strain relief.
 - Single structural path through the clip plate. No secondary strap.
 
 ![Side view: servo on the aluminum frame, 25T horn, linkage to the pin carrier, zip tie saddle](Images/IMG_3882.jpg)

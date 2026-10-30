@@ -49,9 +49,9 @@ Origin: DAO bounty 156, folded into an in-house meetup build charged to QGB-05. 
 
 - JMRRC male clip plate with the Attach Interface PCB V1.4 payload side in its recess.
 - PA6-CF body on the plate carries the buck on top and a damper plate below. A second damper plate on the camera saddle. Saddle clamps the camera body with one M3 socket head.
-- Four blue silicone damper balls between the plates, hot glued. Source and durometer unknown (workshop stock).
+- Four blue silicone damper balls between the plates, hot glued. Source unknown (workshop stock).
 - No enclosure, gasket, or SD door. No outboard arm (not needed on the bottom port). Single load path through the clip plate.
-- Zip ties for lead strain relief.
+- Zip ties for wire strain relief.
 
 ![Side: damper stack between the plates, saddle clamp bolt, zip tied leads](Images/IMG_3888.jpg)
 
@@ -143,7 +143,7 @@ Photos in `Images/` (IMG_3885 to IMG_3889). Video: Arrow Discord and Twitter, me
 6. **No enclosure, no inrush, no fuse.** IP5X criterion not attempted.
 7. **Dampers.** Unknown durometer, hot glued. Vibration isolation criterion asks for a documented spec.
 8. **Bottom port sharing with the latch.** SERVO9 endpoints differ (1000/2000 vs 1315/1750) and both use RC channel 9. Rewrite at every swap.
-9. **Lens swap.** Filter position during the swap not recorded. Confirm with Thomas whether the RGN filter is lens mounted or sensor mounted on this unit.
+9. **Lens swap.** Original wide angle lens was swapped for narrow lens. Filter is sensor mounted on camera. 
 10. **Print material.** All printed parts are PA6-CF (confirmed 2026-09-17), not the PETG-CF called out in the meetup build conventions. Dry the filament before printing. Heat set insert bores may creep if parts are stored humid. Filament brand and drying procedure not recorded.
 
 # V2 Recommendations
